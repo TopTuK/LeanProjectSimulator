@@ -1,0 +1,29 @@
+# Weekly dependency updates. Minor and patch bumps arrive as one grouped PR per
+# ecosystem; majors arrive as individual PRs so each can be reviewed against the
+# test suites (the Tests workflow runs for frontend/** and backend/** changes).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule:
+      interval: weekly
+    groups:
+      npm-minor-and-patch:
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: pip
+    directory: /backend
+    schedule:
+      interval: weekly
+    groups:
+      pip-minor-and-patch:
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

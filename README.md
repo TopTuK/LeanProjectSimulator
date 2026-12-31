@@ -53,6 +53,8 @@ Use the same host in the browser as in the redirect URI (`localhost` and `127.0.
 
 ## Local development
 
+Requires Node 22+ (CI uses 22, the web image is built on `node:22-alpine`) and Python 3.11+ (CI and the API image use 3.12).
+
 ```sh
 docker compose up -d db                      # or any Postgres
 cd backend && pip install -r requirements.txt
